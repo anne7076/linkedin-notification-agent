@@ -48,8 +48,8 @@ graph TD
 
 ### 1. Cloner le dépôt
 ```bash
-git clone https://github.com/anne7076/linkedin-gmail-agent.git
-cd linkedin-gmail-agent
+git clone https://github.com/anne7076/linkedin-notification-agent.git
+cd linkedin-notification-agent
 ```
 
 ### 2. Créer et activer l'environnement virtuel Python
