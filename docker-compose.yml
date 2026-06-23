@@ -1,0 +1,14 @@
+name: langgraph
+services:
+  linkedin-agent:
+    build: .
+    container_name: linkedin_notifications_agent
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    # stdin_open et tty sont essentiels pour la première connexion OAuth
+    # car l'agent vous demandera de copier un lien d'autorisation
+    stdin_open: true
+    tty: true
+    restart: "no"
