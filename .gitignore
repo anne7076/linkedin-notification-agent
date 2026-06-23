@@ -1,0 +1,6 @@
+.env
+__pycache__ 
+
+agent_storage.db
+credentials.json
+token.json
